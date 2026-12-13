@@ -1,0 +1,29 @@
+greenkeeper/
+│
+├── public/
+│   ├── index.html
+│   ├── css/
+│   │   └── styles.css
+│   └── js/
+│       └── app.js
+│
+├── backend/
+│   ├── config/
+│   │   └── database.php
+│   │
+│   ├── models/
+│   │   ├── Plant.php
+│   │   └── Group.php
+│   │
+│   ├── controllers/
+│   │   ├── PlantController.php
+│   │   └── GroupController.php
+│   │
+│   └── api/
+│       ├── plants.php
+│       └── groups.php
+│
+├── database/
+│   └── schema.sql
+│
+└── README.md

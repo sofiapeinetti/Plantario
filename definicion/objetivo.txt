@@ -1,0 +1,91 @@
+La aplicación tendrá dos grandes objetivos:
+1. Administrar las plantas que tenés y las que te gustaría tener.
+2. Organizar sus cuidados y saber qué tareas tenés que realizar cada día.
+
+## Funcionalidades que vamos a desarrollar
+MVP — imprescindible:
+Funcionalidad		Qué permitirá hacer
+Registrar plantas	Crear una ficha de planta.
+Editar plantas		Modificar sus datos.
+Eliminar plantas	Eliminar registros.
+Clasificar		Diferenciar plantas propias y deseadas.
+Agrupar			Organizar plantas por grupos.
+Cuidados		Registrar necesidades de luz, agua y nutrientes.
+Riego			Configurar frecuencia y último riego.
+Agenda diaria		Consultar qué plantas necesitan riego hoy.
+
+Ampliaciones — después del MVP
+Funcionalidad			Qué aportaría
+Ficha botánica ampliada		Propiedades medicinales, toxicidad y observaciones.
+Recordatorios adicionales	Fertilización, poda y trasplante.
+Historial de cuidados		Registrar cuándo realizaste cada tarea.
+Fotografías			Guardar imágenes de cada planta.
+Estadísticas			Cantidad de plantas, tareas pendientes, etc.
+Buscador y filtros		Buscar por especie, grupo o necesidades.
+
+
+## La pantalla principal tendrá:
+- Cantidad de plantas que tenés.
+- Cantidad de plantas que deseás tener.
+- Plantas que necesitan riego hoy.
+- Listado de tareas de riego.
+
+## Ficha de planta
+Cada planta tendrá una ficha con dos grupos de información.
+
+Datos generales
+- Nombre común.
+- Nombre científico (opcional).
+- Grupo.
+- Estado: propia o deseada.
+- Descripción.
+Cuidados
+- Necesidad de luz.
+- Necesidad de agua.
+- Frecuencia de riego en días.
+- Necesidades de nutrientes.
+- Fecha del último riego.
+
+
+## Grupos
+Los grupos permitirán clasificar las plantas:
+- Interior.
+- Exterior.
+- Suculentas.
+- Aromáticas.
+- Huerta.
+- Tropicales.
+Los grupos serán administrables, no categorías fijas programadas en el código.
+
+## Modelo de datos
+Tabla groups
+Campo	Tipo	Descripción
+id	INT	Identificador
+name	VARCHAR(60)	Nombre del grupo
+description	VARCHAR(255)	Descripción opcional
+
+Tabla plants
+Campo	Tipo	Descripción
+id	INT	Identificador
+name	VARCHAR(100)	Nombre común
+scientific_name	VARCHAR(150)	Nombre científico
+description	TEXT	Descripción
+group_id	INT	Relación con grupo
+status	VARCHAR(20)	owned / wishlist
+light	VARCHAR(50)	Necesidad de luz
+water	VARCHAR(50)	Necesidad de agua
+nutrients	TEXT	Necesidades nutricionales
+watering_frequency	INT	Frecuencia en días
+last_watered	DATE	Último riego
+created_at	DATETIME	Fecha de creación
+
+
+## ¿Cómo calcularemos los riegos pendientes?
+Por ejemplo:
+- Frecuencia: 5 días.
+- Último riego: 10 de diciembre.
+- Próximo riego: 15 de diciembre.
+La aplicación comparará la fecha calculada con la fecha actual y mostrará las plantas cuyo riego esté pendiente o corresponda hoy.
+Más adelante, cuando tengamos fertilización, poda, trasplantes e historial, sí tendrá sentido crear una tabla genérica de tareas de cuidado.
+
+

@@ -1,0 +1,10 @@
+# Configuración local
+backend/config/database.php
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
