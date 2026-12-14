@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plantario | Gestión de plantas</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Iconos -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- MENÚ LATERAL -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <i class="bi bi-flower1"></i>
+            <span>Plantario</span>
+        </div>
+
+        <div class="sidebar-section">
+            <small>GENERAL</small>
+
+            <nav>
+                <a href="#" class="nav-link active" data-section="dashboard">
+                    <i class="bi bi-grid"></i>
+                    Dashboard
+                </a>
+
+                <a href="#" class="nav-link" data-section="plants">
+                    <i class="bi bi-flower2"></i>
+                    Mis plantas
+                </a>
+
+                <a href="#" class="nav-link" data-section="wishlist">
+                    <i class="bi bi-heart"></i>
+                    Lista de deseos
+                </a>
+
+                <a href="#" class="nav-link" data-section="groups">
+                    <i class="bi bi-collection"></i>
+                    Grupos
+                </a>
+
+                <a href="#" class="nav-link" data-section="watering">
+                    <i class="bi bi-droplet"></i>
+                    Agenda de riego
+                </a>
+            </nav>
+        </div>
+
+        <div class="sidebar-footer">
+            <i class="bi bi-leaf"></i>
+            <span>Tu pequeño jardín digital</span>
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+
+        <!-- ENCABEZADO -->
+        <header class="topbar">
+
+            <div>
+                <h1 id="page-title">Dashboard</h1>
+                <p id="page-subtitle">Un espacio para cuidar y organizar tus plantas.</p>
+            </div>
+
+            <button class="btn btn-success" id="btn-add-plant">
+                <i class="bi bi-plus-lg"></i>
+                Agregar planta
+            </button>
+
+        </header>
+
+
+        <!-- DASHBOARD -->
+        <section id="dashboard-section" class="content-section">
+
+            <div class="welcome-card">
+                <div>
+                    <h2>¡Bienvenida a Plantario!</h2>
+                    <p>
+                        Organizá tu colección y mantené tus plantas saludables.
+                    </p>
+                </div>
+
+                <i class="bi bi-flower3"></i>
+            </div>
+
+
+            <!-- INDICADORES -->
+            <div class="stats-grid">
+
+                <article class="stat-card">
+                    <div class="stat-icon owned">
+                        <i class="bi bi-flower2"></i>
+                    </div>
+
+                    <div>
+                        <p>Mis plantas</p>
+                        <h3 id="stat-owned">0</h3>
+                    </div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon wishlist">
+                        <i class="bi bi-heart"></i>
+                    </div>
+
+                    <div>
+                        <p>Lista de deseos</p>
+                        <h3 id="stat-wishlist">0</h3>
+                    </div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon watering">
+                        <i class="bi bi-droplet"></i>
+                    </div>
+
+                    <div>
+                        <p>Riegos de hoy</p>
+                        <h3 id="stat-watering">0</h3>
+                    </div>
+                </article>
+
+            </div>
+
+
+            <!-- PLANTAS RECIENTES -->
+            <section class="content-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Mis plantas</h2>
+                        <p>Tu colección actual</p>
+                    </div>
+
+                    <a href="#" data-section="plants">
+                        Ver todas
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div id="recent-plants">
+                    <p class="empty-state">
+                        Todavía no hay plantas para mostrar.
+                    </p>
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- CONTENIDO DINÁMICO DE OTRAS SECCIONES -->
+        <section id="dynamic-section" class="content-section" hidden>
+            <div id="dynamic-content"></div>
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JavaScript propio -->
+<script src="js/app.js"></script>
+
+</body>
+</html>

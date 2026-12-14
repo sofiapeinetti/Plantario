@@ -59,24 +59,25 @@ Los grupos serán administrables, no categorías fijas programadas en el código
 
 ## Modelo de datos
 Tabla groups
-Campo	Tipo	Descripción
-id	INT	Identificador
-name	VARCHAR(60)	Nombre del grupo
+Campo		Tipo		Descripción
+id		INT		Identificador
+name		VARCHAR(60)	Nombre del grupo
 description	VARCHAR(255)	Descripción opcional
+created_at 	TIMESTAMP 	Fecha de creacion automatica
 
 Tabla plants
-Campo	Tipo	Descripción
-id	INT	Identificador
-name	VARCHAR(100)	Nombre común
+Campo		Tipo		Descripción
+id		INT		Identificador
+name		VARCHAR(100)	Nombre común
 scientific_name	VARCHAR(150)	Nombre científico
-description	TEXT	Descripción
-group_id	INT	Relación con grupo
-status	VARCHAR(20)	owned / wishlist
-light	VARCHAR(50)	Necesidad de luz
-water	VARCHAR(50)	Necesidad de agua
-nutrients	TEXT	Necesidades nutricionales
+description	TEXT		Descripción
+group_id	INT		Relación con grupo
+status		VARCHAR(20)	owned / wishlist
+light		VARCHAR(50)	Necesidad de luz
+water		VARCHAR(50)	Necesidad de agua
+nutrients	TEXT		Necesidades nutricionales
 watering_frequency	INT	Frecuencia en días
-last_watered	DATE	Último riego
+last_watered	DATE		Último riego
 created_at	DATETIME	Fecha de creación
 
 
@@ -88,4 +89,24 @@ Por ejemplo:
 La aplicación comparará la fecha calculada con la fecha actual y mostrará las plantas cuyo riego esté pendiente o corresponda hoy.
 Más adelante, cuando tengamos fertilización, poda, trasplantes e historial, sí tendrá sentido crear una tabla genérica de tareas de cuidado.
 
-
+##########################################################################
+index.html
+    |
+    v
+app.js (jQuery)
+    |
+    | AJAX / JSON
+    v
+plants.php (API)
+    |
+    v
+PlantController.php
+    |
+    v
+Plant.php (Modelo)
+    |
+    v
+database.php (PDO)
+    |
+    v
+Base de datos

@@ -1,0 +1,619 @@
+
+/* =========================================
+   PLANTARIO - ESTILOS GENERALES
+========================================= */
+
+:root {
+    --primary: #12e83d;
+    --primary-dark: #0dbb32;
+    --primary-light: #e7f8eb;
+
+    --background: #f5f8f5;
+    --surface: #ffffff;
+
+    --text-primary: #202a23;
+    --text-secondary: #75917b;
+
+    --border: #e8eee9;
+
+    --danger: #e45d5d;
+    --warning: #e8a52b;
+
+    --sidebar-width: 250px;
+
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+
+    --shadow: 0 2px 8px rgba(25, 60, 35, 0.04);
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text-primary);
+    font-size: 14px;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* =========================================
+   ESTRUCTURA PRINCIPAL
+========================================= */
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+    width: var(--sidebar-width);
+    min-width: var(--sidebar-width);
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 25px 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 42px;
+    padding-left: 4px;
+}
+
+.brand i {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--primary);
+    color: #102b17;
+
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.brand span {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.sidebar-section small {
+    display: block;
+    color: #a2b4a5;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    margin: 0 0 14px 12px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 14px 13px;
+
+    color: #659071;
+    font-size: 14px;
+    font-weight: 500;
+
+    border-radius: var(--radius-sm);
+    transition: background 0.2s, color 0.2s;
+}
+
+.sidebar .nav-link i {
+    font-size: 19px;
+}
+
+.sidebar .nav-link:hover {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+}
+
+.sidebar .nav-link.active {
+    background: var(--primary);
+    color: #102b17;
+    font-weight: 600;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.sidebar-footer i {
+    font-size: 20px;
+    color: #4d9b61;
+}
+
+
+/* =========================================
+   CONTENIDO PRINCIPAL
+========================================= */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 0 32px 40px;
+}
+
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+.topbar {
+    min-height: 90px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    border-bottom: 1px solid var(--border);
+    margin: 0 -32px 34px;
+    padding: 18px 32px;
+
+    background: rgba(255, 255, 255, 0.85);
+}
+
+.topbar h1 {
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+.topbar p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   BOTONES
+========================================= */
+
+.btn-success {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #102b17;
+
+    border-radius: var(--radius-sm);
+    padding: 11px 18px;
+
+    font-weight: 600;
+    font-size: 13px;
+
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: white;
+}
+
+.btn-success:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================================
+   SECCIONES
+========================================= */
+
+.content-section {
+    width: 100%;
+}
+
+.welcome-card {
+    background: var(--primary-light);
+    border: 1px solid #d9f0df;
+
+    border-radius: var(--radius-md);
+
+    padding: 25px 30px;
+    margin-bottom: 28px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.welcome-card h2 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.welcome-card p {
+    color: var(--text-secondary);
+    margin: 0;
+    font-size: 14px;
+}
+
+.welcome-card > i {
+    font-size: 54px;
+    color: #62b878;
+    opacity: 0.8;
+}
+
+
+/* =========================================
+   TARJETAS DE ESTADÍSTICAS
+========================================= */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+
+    margin-bottom: 34px;
+}
+
+.stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+    padding: 22px;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    box-shadow: var(--shadow);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+    font-size: 21px;
+}
+
+.stat-icon.owned {
+    background: #d9f8e0;
+    color: #16c943;
+}
+
+.stat-icon.wishlist {
+    background: #fff2cd;
+    color: #d99b21;
+}
+
+.stat-icon.watering {
+    background: #dcecff;
+    color: #3688db;
+}
+
+.stat-card p {
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.stat-card h3 {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0;
+}
+
+
+/* =========================================
+   TARJETAS DE CONTENIDO
+========================================= */
+
+.content-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+    padding: 25px;
+    box-shadow: var(--shadow);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    color: var(--text-secondary);
+    margin: 0;
+    font-size: 13px;
+}
+
+.section-heading a {
+    color: #57976a;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.section-heading a:hover {
+    color: var(--primary-dark);
+}
+
+.empty-state {
+    text-align: center;
+    padding: 45px 20px;
+    color: var(--text-secondary);
+    background: #fafcfb;
+    border-radius: var(--radius-sm);
+}
+
+
+/* =========================================
+   TARJETAS DE PLANTAS
+   Preparadas para el contenido dinámico
+========================================= */
+
+.plant-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.plant-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.plant-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(25, 60, 35, 0.09);
+}
+
+.plant-card-image {
+    height: 190px;
+    position: relative;
+    background: #edf2ed;
+}
+
+.plant-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.plant-card-group {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    background: rgba(255, 255, 255, 0.92);
+    color: #548563;
+
+    padding: 5px 9px;
+    border-radius: 5px;
+
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.plant-card-body {
+    padding: 17px;
+}
+
+.plant-card-body h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.plant-card-body .scientific-name {
+    color: var(--text-secondary);
+    font-style: italic;
+    font-size: 12px;
+}
+
+.plant-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+    .plant-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+    .sidebar {
+        width: 210px;
+        min-width: 210px;
+        padding: 20px 14px;
+    }
+
+    .main-content {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .topbar {
+        margin-left: -22px;
+        margin-right: -22px;
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plant-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 14px;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+        margin-bottom: 15px;
+    }
+
+    .sidebar-section small,
+    .sidebar-footer {
+        display: none;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 6px;
+    }
+
+    .sidebar .nav-link {
+        flex-shrink: 0;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .sidebar .nav-link i {
+        font-size: 16px;
+    }
+
+    .main-content {
+        padding: 0 15px 25px;
+    }
+
+    .topbar {
+        margin: 0 -15px 22px;
+        padding: 16px 15px;
+        align-items: flex-start;
+    }
+
+    .topbar h1 {
+        font-size: 18px;
+    }
+
+    .topbar p {
+        font-size: 11px;
+    }
+
+    .topbar .btn {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+
+    .welcome-card {
+        padding: 20px;
+    }
+
+    .welcome-card h2 {
+        font-size: 18px;
+    }
+
+    .welcome-card > i {
+        font-size: 38px;
+    }
+
+    .stats-grid {
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 17px;
+    }
+
+    .content-card {
+        padding: 17px;
+    }
+
+    .plant-grid {
+        grid-template-columns: 1fr;
+    }
+}
