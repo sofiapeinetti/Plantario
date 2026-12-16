@@ -85,7 +85,7 @@
                 <p id="page-subtitle">Un espacio para cuidar y organizar tus plantas.</p>
             </div>
 
-            <button class="btn btn-success" id="btn-add-plant">
+            <button type="button" class="btn btn-success" id="btn-add-plant">
                 <i class="bi bi-plus-lg"></i>
                 Agregar planta
             </button>
@@ -162,7 +162,7 @@
                     </a>
                 </div>
 
-                <div id="recent-plants">
+                <div id="recent-plants" class="plant-grid"> 
                     <p class="empty-state">
                         Todavía no hay plantas para mostrar.
                     </p>
@@ -176,6 +176,121 @@
         <!-- CONTENIDO DINÁMICO DE OTRAS SECCIONES -->
         <section id="dynamic-section" class="content-section" hidden>
             <div id="dynamic-content"></div>
+        </section>
+
+
+        <!-- MODAL PARA AGREGAR PLANTA -->
+        <section id="modal-add-plant" class="modal fade" tabindex="-1">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <h5 class="modal-title">Agregar nueva planta</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+
+                    <form id="add-plant-form">
+
+                        <div class="modal-body">
+
+                            <!-- Nombre -->
+                            <div class="row mb-3">
+                                <div class="col">
+                                    <label for="name" class="form-label">
+                                        Nombre de la planta *
+                                    </label>
+                                    <input type="text" class="form-control" id="name" name="name" maxlength="100" required>
+                                </div>
+
+                                <div class="col">
+                                    <label for="scientific_name" class="form-label">
+                                        Nombre científico
+                                    </label>
+                                    <input type="text" class="form-control" id="scientific_name" name="scientific_name" maxlength="150">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="status" class="form-label">Estado *</label>
+                                <select class="form-select" id="status" name="status" required>
+                                    <option value="owned">¡Ya la tengo!</option>
+                                    <option value="wishlist">¡Quiero tenerla!</option>
+                                </select>
+                            </div>
+
+                            <div class="row mb-3">
+
+                                <div class="col">
+                                    <label for="light" class="form-label">
+                                        Luminosidad
+                                    </label>
+                                    <select class="form-select" id="light" name="light">
+                                        <option value="">Seleccionar</option>
+                                        <option value="Poca/Indirecta">Poca / Indirecta</option>
+                                        <option value="Media/Semisombra">Media / Semisombra</option>
+                                        <option value="Alta/Sol directo">Alta / Sol directo</option>
+                                    </select>
+                                </div>
+
+                                <div class="col">
+                                    <label for="group_id" class="form-label">
+                                        Grupo
+                                    </label>
+                                    <select class="form-select" id="group_id" name="group_id">
+                                        // hacer desde jQuery
+                                    </select>
+                                </div>
+
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="water" class="form-label">
+                                    Riego
+                                </label>
+                                <input type="text" class="form-control" id="water" name="water" maxlength="50">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="watering_frequency" class="form-label">
+                                    Frecuencia de riego (días)
+                                </label>
+                                <input type="number" class="form-control" id="watering_frequency" name="watering_frequency" min="1">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="last_watered" class="form-label">
+                                    Fecha del último riego
+                                </label>
+                                <input type="date" class="form-control" id="last_watered" name="last_watered">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="nutrients" class="form-label">
+                                    Nutrientes
+                                </label>
+                                <textarea class="form-control"
+                                    id="nutrients" name="nutrients"></textarea>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="description" class="form-label">
+                                    Descripción
+                                </label>
+                                <textarea class="form-control" id="description" name="description" rows="3"></textarea>
+                            </div>
+
+                        </div>
+
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                            <button type="submit" class="btn btn-success">
+                                Guardar planta
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
         </section>
 
     </main>

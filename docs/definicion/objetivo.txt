@@ -79,9 +79,10 @@ nutrients	TEXT		Necesidades nutricionales
 watering_frequency	INT	Frecuencia en días
 last_watered	DATE		Último riego
 created_at	DATETIME	Fecha de creación
+-------------- FALTA AGREGAR IMAGEN
 
 
-## ¿Cómo calcularemos los riegos pendientes?
+## ¿Cómo calcular los riegos pendientes?
 Por ejemplo:
 - Frecuencia: 5 días.
 - Último riego: 10 de diciembre.
@@ -89,24 +90,4 @@ Por ejemplo:
 La aplicación comparará la fecha calculada con la fecha actual y mostrará las plantas cuyo riego esté pendiente o corresponda hoy.
 Más adelante, cuando tengamos fertilización, poda, trasplantes e historial, sí tendrá sentido crear una tabla genérica de tareas de cuidado.
 
-##########################################################################
-index.html
-    |
-    v
-app.js (jQuery)
-    |
-    | AJAX / JSON
-    v
-plants.php (API)
-    |
-    v
-PlantController.php
-    |
-    v
-Plant.php (Modelo)
-    |
-    v
-database.php (PDO)
-    |
-    v
-Base de datos
+

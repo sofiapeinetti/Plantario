@@ -617,3 +617,105 @@ button {
         grid-template-columns: 1fr;
     }
 }
+
+
+.plant-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plant-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+}
+
+.plant-card-image {
+    height: 180px;
+    object-fit: cover;
+}
+
+.plant-scientific {
+    color: #829187;
+    font-size: 0.85rem;
+    font-style: italic;
+    margin-bottom: 16px;
+}
+
+.plant-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.85rem;
+    color: #607567;
+    padding-top: 12px;
+    border-top: 1px solid #eeeeee;
+}
+
+.plant-group {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #e8f3e9;
+    color: #438354;
+    font-size: 0.75rem;
+}
+
+.plant-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plant-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+}
+
+.plant-card-image {
+    height: 180px;
+    object-fit: cover;
+}
+
+.plant-scientific {
+    color: #829187;
+    font-size: 0.85rem;
+    font-style: italic;
+    margin-bottom: 16px;
+}
+
+.plant-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.85rem;
+    color: #607567;
+    padding-top: 12px;
+    border-top: 1px solid #eeeeee;
+}
+
+.plant-group {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #e8f3e9;
+    color: #438354;
+    font-size: 0.75rem;
+}
+
+.plant-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 12px;
+}
+
+.plant-actions button {
+    flex: 1;
+}
