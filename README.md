@@ -1,4 +1,4 @@
-# GreenKeeper
+# Plantario
 
 Sistema web para gestionar plantas, organizar sus cuidados y realizar un seguimiento de las tareas de mantenimiento.
 
